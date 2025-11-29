@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Recording Ternak</title>
+</head>
+<body>
+  <h1>Data Recording Ternak</h1>
+  <a href="/add">+ Tambah Data</a>
+  <table border="1" cellpadding="5" cellspacing="0">
+    <tr>
+      <th>ID</th>
+      <th>Jenis Sapi/Domba/Kambing</th>
+      <th>Jenis Kelamin</th>
+      <th>Tgl Datang</th>
+      <th>Tgl Keluar</th>
+      <th>Harga Beli</th>
+      <th>Harga Jual</th>
+      <th>Bobot Datang</th>
+      <th>Bobot Keluar</th>
+      <th>Pakan Harian</th>
+      <th>ADG</th>
+      <th>BCS</th>
+      <th>Umur</th>
+      <th>Varietas</th>
+      <th>Aksi</th>
+    </tr>
+    <% data.forEach(row => { %>
+    <tr>
+      <td><%= row.id %></td>
+      <td><%= row.jenis_sapi %></td>
+      <td><%= row.jenis_kelamin %></td>
+      <td><%= row.tanggal_datang %></td>
+      <td><%= row.tanggal_keluar %></td>
+      <td><%= row.harga_beli %></td>
+      <td><%= row.harga_jual %></td>
+      <td><%= row.bobot_datang %></td>
+      <td><%= row.bobot_keluar %></td>
+      <td><%= row.pakan_harian %></td>
+      <td><%= row.adg ? row.adg.toFixed(2) : '-' %></td>
+      <td><%= row.bcs %></td>
+      <td><%= row.umur %></td>
+      <td><%= row.varietas %></td>
+      <td>
+        <form method="POST" action="/delete/<%= row.id %>">
+          <button type="submit">Hapus</button>
+        </form>
+      </td>
+    </tr>
+    <% }) %>
+  </table>
+</body>
+</html>

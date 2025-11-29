@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tambah Data Ternak</title>
+</head>
+<body>
+  <h1>Tambah Data Recording Ternak</h1>
+  <form method="POST" action="/add">
+    <label>Jenis Sapi/Domba/Kambing:</label><br>
+    <input type="text" name="jenis_sapi" required><br>
+
+    <label>Jenis Kelamin:</label><br>
+    <input type="text" name="jenis_kelamin"><br>
+
+    <label>Tanggal Datang:</label><br>
+    <input type="date" name="tanggal_datang"><br>
+
+    <label>Tanggal Keluar:</label><br>
+    <input type="date" name="tanggal_keluar"><br>
+
+    <label>Harga Beli:</label><br>
+    <input type="number" step="0.01" name="harga_beli"><br>
+
+    <label>Harga Jual:</label><br>
+    <input type="number" step="0.01" name="harga_jual"><br>
+
+    <label>Bobot Datang (kg):</label><br>
+    <input type="number" step="0.01" name="bobot_datang"><br>
+
+    <label>Bobot Keluar (kg):</label><br>
+    <input type="number" step="0.01" name="bobot_keluar"><br>
+
+    <label>Pakan Harian (kg):</label><br>
+    <input type="number" step="0.01" name="pakan_harian"><br>
+
+    <label>Body Condition Score (BCS):</label><br>
+    <input type="text" name="bcs"><br>
+
+    <label>Umur (bulan):</label><br>
+    <input type="number" name="umur"><br>
+
+    <label>Varietas:</label><br>
+    <input type="text" name="varietas"><br><br>
+
+    <button type="submit">Simpan</button>
+  </form>
+</body>
+</html>
